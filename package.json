@@ -1,6 +1,10 @@
 {
   "name": "decky-bazaar",
   "version": "1.2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielcamilo1/decky-bazaar.git"
+  },
   "description": "Manage every installed Decky plugin, including ones from outside the official store, and keep them updated from GitHub releases.",
   "type": "module",
   "scripts": {
